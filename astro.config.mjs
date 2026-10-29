@@ -7,7 +7,7 @@ export default defineConfig({
   devToolbar: { enabled: false },
   output: 'server', 
   
-  // ✅ REMOVE runtime from here
+  // ✅ Simple adapter call - NO runtime property
   adapter: vercel(), 
   
   vite: {
