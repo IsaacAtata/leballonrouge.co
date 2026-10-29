@@ -1,4 +1,5 @@
 // astro.config.mjs
+// @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite'; 
 import vercel from '@astrojs/vercel/serverless'; 
@@ -7,7 +8,7 @@ export default defineConfig({
   devToolbar: { enabled: false },
   output: 'server', 
   
-  // ✅ Simple adapter call - NO runtime property
+  // ✅ NO runtime here - let vercel.json handle it
   adapter: vercel(), 
   
   vite: {
