@@ -10,15 +10,19 @@ const c = {
   phone: "519-753-6541",
   phoneTel: "15197536541",
   email: "leballonrougebrantford@cscmonavenir.ca",
-  supervisor: "Awatef Belghiti",
-  school: "École élémentaire Sainte Marguerite Bourgeoys",
+  supervisor: "Hortencia Kangu",
+  school: "La Garderie Le Ballon Rouge Brantford",
   programs: ["Bambins", "Préscolaires", "Avant et Après école"],
   inscriptionHref: "/inscription/brantford/",
   mapsQuery: encodeURIComponent("60 Clench Ave, Brantford, ON N3T 1B8"),
   googlePlaceUrl: "https://www.google.com/maps/place/Ballon+Rouge+Brantford+Le/@43.1249678,-80.2692262,17z/data=!3m1!5s0x882c66224ef0d12b:0x7c74146ac0ce288b!4m15!1m8!3m7!1s0x882c662250f94ca7:0xa61c9f61580b00a2!2s60+Clench+Ave,+Brantford,+ON+N3T+1B9!3b1!8m2!3d43.1249678!4d-80.2692262!16s%2Fg%2F11c0vpmtmg!3m5!1s0x882c662248959271:0x878929e7f1c7180b!8m2!3d43.1249728!4d-80.2692683!16s%2Fg%2F1hc0sm54k?entry=ttu",
 
-  // UPDATED: Removed /assets/images/ prefix. SecureImage handles base path.
   staff: [
+    { 
+      name: "Hortencia", 
+      photo: "Staff Brantford/Hortencia.jpg", 
+      description: "Superviseure passionnée avec 8 ans d'expérience. Elle allie créativité, danse et contes pour offrir un milieu de vie joyeux, sécurisant et stimulant pour les enfants." 
+    },
     { 
       name: "Emma", 
       photo: "Staff Brantford/IMG_4776.jpg", 
@@ -61,7 +65,6 @@ const c = {
     }
   ],
 
-  // Activities with sensitive={true} for privacy protection
   activities: [
     { src: "", alt: "Bricolage en groupe" },
     { src: "", alt: "Jeux extérieurs" },
@@ -107,7 +110,7 @@ const c = {
         </ul>
 
         <div class="mt-5 space-y-2">
-          <a href={`tel:${c.phoneTel}`} class="flex items-center gap-3 rounded-2xl border border-black/10 bg-white/60 px-4 py-3 text-sm font-extrabold text-slate-800 hover:bg-white"> {c.phone}</a>
+          <a href={`tel:${c.phoneTel}`} class="flex items-center gap-3 rounded-2xl border border-black/10 bg-white/60 px-4 py-3 text-sm font-extrabold text-slate-800 hover:bg-white">📞 {c.phone}</a>
           <a href={`mailto:${c.email}`} class="flex items-center gap-3 rounded-2xl border border-black/10 bg-white/60 px-4 py-3 text-sm font-extrabold text-red-700 hover:bg-white">✉️ {c.email}</a>
         </div>
 
@@ -146,7 +149,7 @@ const c = {
     
     <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
       {c.staff.map((s) => (
-        <!-- FLIP CARD CONTAINER -->
+        /** FLIP CARD CONTAINER */
         <div class="staff-card-container">
           <div class="staff-card-inner">
             

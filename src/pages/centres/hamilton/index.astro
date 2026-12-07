@@ -10,15 +10,19 @@ const c = {
   phone: "905-383-8371",
   phoneTel: "19053838371",
   email: "leballonrouge@cscmonavenir.ca",
-  supervisor: "Pierangela Lattuca",
+  supervisor: "Sanaa Ait El Haj",
   school: "École élémentaire Mon Seigneur de Laval",
   programs: ["Bambins", "Préscolaires", "Avant et Après école"],
   inscriptionHref: "/inscription/hamilton/",
   mapsQuery: encodeURIComponent("135 Bendamere Ave, Hamilton, ON L9C 1N4"),
   googlePlaceUrl: "https://www.google.com/maps/place/Le+Ballon+Rouge/@43.2340612,-79.8920059,17z/data=!4m15!1m8!3m7!1s0x882c9b19663e1913:0x3b7c4b5e166434dc!2s135+Bendamere+Ave,+Hamilton,+ON+L9C+1N4!3b1!8m2!3d43.2341417!4d-79.892331!16s%2Fg%2F11bw41tzwd!3m5!1s0x882c9b19663e1913:0x5fe06c0c04a1ded3!8m2!3d43.2340319!4d-79.8917385!16s%2Fg%2F1vrqb8ch?entry=ttu",
 
-  // UPDATED: Added new staff members (Akram, Emna, Majida, Ketsia, Marwa)
   staff: [
+    { 
+      name: "Sanaa", 
+      photo: "Staff Hamilton/Sanaa.jpg", 
+      description: "Superviseure douce et attentionnée, elle veille au bien-être de chaque enfant et de l'équipe. Calme et organisée, elle crée un environnement où chacun se sent accueilli, respecté et en confiance." 
+    },
     { 
       name: "Fadwa Elkhorji", 
       photo: "Staff Hamilton/Fadwa.jpg", 
@@ -59,7 +63,6 @@ const c = {
       photo: "Staff Hamilton/Jeanne.jpg", 
       description: "Passionnée par la petite enfance, elle aime explorer la nature et la musique. Empathique et bienveillante, elle offre un environnement où les enfants s'épanouissent." 
     },
-    // NEW STAFF MEMBERS BELOW
     { 
       name: "Akram", 
       photo: "Staff Hamilton/Akram.JPG", 
@@ -85,13 +88,11 @@ const c = {
       photo: "Staff Hamilton/Marwa.JPG", 
       description: "Organisée et empathique, elle assure un cadre sécurisant propice à l'épanouissement. Elle valorise l'autonomie et la coopération entre les enfants." 
     },
-
     { 
       name: "Ermeline", 
       photo: "Staff Hamilton/Ermeline.jpg", 
       description: "Étudiante en éducation de la petite enfance au Collège Boréal, elle accompagne les enfants dans leurs découvertes avec bienveillance et patience." 
     },
-
     { 
       name: "Michelle II.", 
       photo: "Staff Hamilton/Michelle II.JPG", 
@@ -188,7 +189,7 @@ const c = {
     
     <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
       {c.staff.map((s) => (
-        <!-- FLIP CARD CONTAINER -->
+        /** FLIP CARD CONTAINER */
         <div class="staff-card-container">
           <div class="staff-card-inner">
             
