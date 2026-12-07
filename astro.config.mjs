@@ -1,12 +1,12 @@
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite'; 
-import vercel from '@astrojs/vercel/serverless'; 
+import netlify from '@astrojs/netlify'; // Changed import
 
 export default defineConfig({
   devToolbar: { enabled: false },
   output: 'server', 
-  adapter: vercel(), // Keep it simple
+  adapter: netlify(), // Changed to netlify()
   vite: {
     plugins: [tailwindcss()],
     server: { allowedHosts: ['.ngrok-free.dev'] }
